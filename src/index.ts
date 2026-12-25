@@ -78,7 +78,7 @@ export async function main() {
   ]);
 
   if (!Object.keys(methodsDefinitions).length) {
-    consoleLogErrorAndExit(`${chalk.greenBright('responses.json')} file is invalid.`);
+    consoleLogErrorAndExit(`${chalk.greenBright('methods.json')} file is invalid.`);
     return;
   }
 
